@@ -1,0 +1,64 @@
+{
+  "expanded": [
+    7,
+    3,
+    3,
+    2,
+    3,
+    2,
+    6,
+    1
+  ],
+  "differences": [],
+  "latency_without_expansion": {
+    "stock": {
+      "n": 9492,
+      "p50_ms": 2.82295,
+      "p95_ms": 4.620145
+    },
+    "patched": {
+      "n": 9492,
+      "p50_ms": 2.9409,
+      "p95_ms": 4.588549999999997
+    }
+  },
+  "latency_checked_without_expansion": {
+    "stock": {
+      "n": 9040,
+      "p50_ms": 2.8336,
+      "p95_ms": 4.639204999999999
+    },
+    "patched": {
+      "n": 9040,
+      "p50_ms": 2.9492,
+      "p95_ms": 4.6032399999999996
+    }
+  },
+  "example": {
+    "original": {
+      "stock": {
+        "id": "winner",
+        "score": 0.50019957890397
+      },
+      "patched": {
+        "id": "winner",
+        "score": 0.50019957890397
+      }
+    },
+    "swapped": {
+      "stock": {
+        "id": "alpha1",
+        "score": 0.4461530945865236
+      },
+      "patched": {
+        "id": "winner",
+        "score": 0.5001995789039702
+      }
+    }
+  },
+  "revision": "724bc5786cb562cbca216b07d416a9d3b31d0747",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "hash_seed": "0"
+}
